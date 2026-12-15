@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Micha&#322; &#321;uczak's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 13, Total Commits  : 2569, Total PRs: 672, Total Issues: 258, Contributed to (last year): 11</desc>
+        <desc id="descId">Total Stars Earned: 13, Total Commits  : 2566, Total PRs: 672, Total Issues: 258, Contributed to (last year): 11</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 87.5323952573141;
+        stroke-dashoffset: 87.54708928620647;
       }
     }
   
